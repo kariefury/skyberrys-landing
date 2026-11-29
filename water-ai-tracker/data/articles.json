@@ -10819,6 +10819,36 @@
       "title": "slimsomania/game-flipper",
       "url": "https://github.com/slimsomania/game-flipper",
       "snippet": "Stars:0 | Flipsy: a bottle-flip skill game for the browser on PC and phone. Judge the water level, set the power, and land the bottle upright. Built with autonomous Claude Code agents. TypeScript, Phaser 3, planck.js."
+    },
+    {
+      "date": "2026-11-29",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "vg1104377-jpg/Water-Quality-Prediction",
+      "url": "https://github.com/vg1104377-jpg/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Water Quality Prediction using Machine Learning with Python"
+    },
+    {
+      "date": "2026-11-29",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "waterdolphinkiller/waterdolphinkiller.github.io",
+      "url": "https://github.com/waterdolphinkiller/waterdolphinkiller.github.io",
+      "snippet": "Stars:0 | 12 local-first open-source tools & 8 native MCP servers for Claude Code, Cursor, offline CSV repair, forensic SEO, and US CTV ad QA."
+    },
+    {
+      "date": "2026-11-29",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "parsasohrab1/articles-Advances-in-Water-Resources-claude",
+      "url": "https://github.com/parsasohrab1/articles-Advances-in-Water-Resources-claude",
+      "snippet": "Stars:0 | "
     }
   ]
 }

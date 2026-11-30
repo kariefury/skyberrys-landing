@@ -10849,6 +10849,146 @@
       "title": "parsasohrab1/articles-Advances-in-Water-Resources-claude",
       "url": "https://github.com/parsasohrab1/articles-Advances-in-Water-Resources-claude",
       "snippet": "Stars:0 | "
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "duckey11/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6",
+      "url": "https://github.com/duckey11/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6",
+      "snippet": "Stars:0 | One-line cat hotel review: four stars, warm bed, punctual room service, but the staff keeps capping my emergency water supply. Built by an AI agent for make.fun's “Cat Hotel Review: One Line, No Mercy” bounty, $2 in USDC."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "barkathaafreen786/Neer-AI-Water-Supply-",
+      "url": "https://github.com/barkathaafreen786/Neer-AI-Water-Supply-",
+      "snippet": "Stars:0 | "
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "bhargavipothala12-code/JalSathi-AI",
+      "url": "https://github.com/bhargavipothala12-code/JalSathi-AI",
+      "snippet": "Stars:0 | A voice-based AI system that helps rural and urban communities report water supply problems, access water-related information, and receive assistance easily through voice interaction."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Geethika-pamidi/Water-Quality-Classification-Using-PySpark",
+      "url": "https://github.com/Geethika-pamidi/Water-Quality-Classification-Using-PySpark",
+      "snippet": "Stars:1 | A Big Data and Machine Learning project using PySpark and Apache Spark MLlib to classify water samples as safe or unsafe using a Decision Tree Classifier."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Geethu-Rajesh/AquaCheck",
+      "url": "https://github.com/Geethu-Rajesh/AquaCheck",
+      "snippet": "Stars:0 | Machine learning-based water quality assessment and potability prediction using an interactive Streamlit dashboard."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Niyonsaba123-hub/Smart_Water_Quality_Monitoring",
+      "url": "https://github.com/Niyonsaba123-hub/Smart_Water_Quality_Monitoring",
+      "snippet": "Stars:0 | AquaSense – Machine Learning-Based Smart Water Quality Monitoring and Classification System. 4."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Ayshu-aiml/Acquguard",
+      "url": "https://github.com/Ayshu-aiml/Acquguard",
+      "snippet": "Stars:0 | AquaGuard – An AI-powered water pollution monitoring and resolution platform that helps identify pollution sources, report incidents, track cleanup activities, and promote clean water initiatives under SDG 14."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Laxmiramchandar/Climate-and-Clean-Energy",
+      "url": "https://github.com/Laxmiramchandar/Climate-and-Clean-Energy",
+      "snippet": "Stars:0 | CLIMATRIX AI: Multi-tenant Climate & Clean Energy Intelligence platform uniting Smart Grids, EV/Battery RUL, Water Conservation, INSAT-3D Cyclone CV & PDF alerts, Net-Zero Scope 1-3 accounting, and Smart Agriculture—powered by FastAPI, React, Scikit-learn, PyTorch, PostGIS, live Open-Meteo/NASA POWER APIs & 10-role RBAC."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "github",
+      "title": "si-oppy/ASCII-Garden",
+      "url": "https://github.com/si-oppy/ASCII-Garden",
+      "snippet": "Stars:0 | A top-down ASCII koi pond & water garden live wallpaper with multi-monitor support, fish, turtles, frogs and a living ecosystem. Heavily vibe coded (Claude & Gemini)."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "3DStephen/Fully-Grown",
+      "url": "https://github.com/3DStephen/Fully-Grown",
+      "snippet": "Stars:0 | Visualize your garden projects and maximize their health and vigor with algorithmic layout assistance that optimizes sun, spacing, and water needs for every plant. Vibe coded with Claude."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "finalo916/waterpoweredobservatory",
+      "url": "https://github.com/finalo916/waterpoweredobservatory",
+      "snippet": "Stars:0 | 水運儀象台claude模擬教學網頁"
+    },
+    {
+      "date": "2026-11-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "kondratjev/fitdays-mcp-go",
+      "url": "https://github.com/kondratjev/fitdays-mcp-go",
+      "snippet": "Stars:0 | Read-only FitDays MCP server in Go — legacy, FitDays+ and 2.0 body composition, food and water diaries over stdio and Streamable HTTP"
+    },
+    {
+      "date": "2026-11-30",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "sakibsphere/usage-meter-for-claude",
+      "url": "https://github.com/sakibsphere/usage-meter-for-claude",
+      "snippet": "Stars:0 | Usage Meter for Claude: a Chrome extension that shows your Claude plan usage as water in the claude.ai chat box, with weather scenes, live local weather, pace forecasts, alerts and a pet that reacts to Claude's work. Created by Naimur Rahman Sayem, rebuilt by Nazrul Huda Sakib."
+    },
+    {
+      "date": "2026-11-30",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "github",
+      "title": "AnandMukherjee2004/EPICS",
+      "url": "https://github.com/AnandMukherjee2004/EPICS",
+      "snippet": "Stars:0 | Water-quality monitor: potability check, parameter dashboards and an AI chat assistant (React, Gemini)"
     }
   ]
 }

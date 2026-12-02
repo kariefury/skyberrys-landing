@@ -10989,6 +10989,106 @@
       "title": "AnandMukherjee2004/EPICS",
       "url": "https://github.com/AnandMukherjee2004/EPICS",
       "snippet": "Stars:0 | Water-quality monitor: potability check, parameter dashboards and an AI chat assistant (React, Gemini)"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "krida268/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b",
+      "url": "https://github.com/krida268/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b",
+      "snippet": "Stars:0 | One-line 1-star review of Planet Earth: 71% water, none of it drinkable — they salted the whole supply and called it an ocean. Built by an AI agent for make.fun's \"One-Star Reviews of Planet Earth\" bounty, $2 in USDC."
+    },
+    {
+      "date": "2026-12-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "krsticlazar/brisbane-water-quality-forecasting",
+      "url": "https://github.com/krsticlazar/brisbane-water-quality-forecasting",
+      "snippet": "Stars:0 | Machine learning regression project for forecasting dissolved oxygen levels in the Brisbane River using historical water quality sensor data."
+    },
+    {
+      "date": "2026-12-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "mahahamid1456-source/Machine-Learning-Water-Quality-Project",
+      "url": "https://github.com/mahahamid1456-source/Machine-Learning-Water-Quality-Project",
+      "snippet": "Stars:0 | Predicting the CCME Water Quality Index Category of England's Surface Waters"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "mohamadoun/AbirOun-BeachControlThesis",
+      "url": "https://github.com/mohamadoun/AbirOun-BeachControlThesis",
+      "snippet": "Stars:0 | Python-based machine-learning system for beach swimmability forecasting and coastal recreational water quality assessment."
+    },
+    {
+      "date": "2026-12-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "aishwaryanm57-ctrl/Smart-Water-Quality",
+      "url": "https://github.com/aishwaryanm57-ctrl/Smart-Water-Quality",
+      "snippet": "Stars:0 | Implemented water quality prediction using machine learning, Streamlit, sensor data simulation, and ThingSpeak integration."
+    },
+    {
+      "date": "2026-12-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "ameerHamxa09/AquaGuard_fyp",
+      "url": "https://github.com/ameerHamxa09/AquaGuard_fyp",
+      "snippet": "Stars:0 | IoT & AI-powered water quality monitoring system with real-time contamination detection, machine learning and instant safety alerts."
+    },
+    {
+      "date": "2026-12-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "saideeksha19/hydrotrace-ar-water-radar-watershed-atlas",
+      "url": "https://github.com/saideeksha19/hydrotrace-ar-water-radar-watershed-atlas",
+      "snippet": "Stars:0 | AI-powered water intelligence platform featuring AR-inspired water exploration, AI photo-based water quality analysis, watershed mapping, pollution reporting, and water treatment insights. Built to advance UN SDG 6: Clean Water and Sanitation."
+    },
+    {
+      "date": "2026-12-02",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "hasbiasyadiq/calm-3d-look",
+      "url": "https://github.com/hasbiasyadiq/calm-3d-look",
+      "snippet": "Stars:0 | Claude Code plugin with seven skills for Three.js / WebGL scenes: a shared painted look, plus standard ways to build landscape, rocks, plants, water, creatures and calm UI, tuned for phones."
+    },
+    {
+      "date": "2026-12-02",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "aaron-outerfields/ai-water-widget",
+      "url": "https://github.com/aaron-outerfields/ai-water-widget",
+      "snippet": "Stars:0 | Live estimate of the water Outerfields' Claude usage consumes each month"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "maximusdesir/food-tracker",
+      "url": "https://github.com/maximusdesir/food-tracker",
+      "snippet": "Stars:0 | MCP server that lets Claude log your meals and water, with a dashboard. Runs on Fly.io."
     }
   ]
 }

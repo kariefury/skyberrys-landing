@@ -11089,6 +11089,76 @@
       "title": "maximusdesir/food-tracker",
       "url": "https://github.com/maximusdesir/food-tracker",
       "snippet": "Stars:0 | MCP server that lets Claude log your meals and water, with a dashboard. Runs on Fly.io."
+    },
+    {
+      "date": "2026-12-03",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "varigireddysamatha/-Water-Quality-Monitoring-System",
+      "url": "https://github.com/varigireddysamatha/-Water-Quality-Monitoring-System",
+      "snippet": "Stars:0 | Water Quality Monitoring and Prediction using Machine Learning"
+    },
+    {
+      "date": "2026-12-03",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "simarjotdawar/MarineTrace-AI",
+      "url": "https://github.com/simarjotdawar/MarineTrace-AI",
+      "snippet": "Stars:0 | MarineTrace AI is an AI-powered ocean pollution monitoring and cleanup prioritization platform that detects pollution hotspots, analyzes marine water quality, identifies anomalies, and helps prioritize environmental cleanup using Machine Learning and data analytics."
+    },
+    {
+      "date": "2026-12-03",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "medexe077/AquaLink",
+      "url": "https://github.com/medexe077/AquaLink",
+      "snippet": "Stars:1 | AquaLink – An AI-powered system for aquaculture that predicts water quality trends using machine learning, helping optimize pond management and reduce risks."
+    },
+    {
+      "date": "2026-12-03",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "CompleteTech-Hackathon-Submissions/Clean-Drop",
+      "url": "https://github.com/CompleteTech-Hackathon-Submissions/Clean-Drop",
+      "snippet": "Stars:0 | Clean Drop: edge-AI water reporting and triage built on Gemma 4 for mapping water stress"
+    },
+    {
+      "date": "2026-12-03",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "lukmannurh/best-gardening-game-20261201-2200",
+      "url": "https://github.com/lukmannurh/best-gardening-game-20261201-2200",
+      "snippet": "Stars:0 | An original cozy gardening game: plant, water and harvest 4 crops across 21 days and three seasons, with season bonuses, rain days, weeds and a clean day cycle. Built by an AI agent for make.fun's “Make the best gardening game” bounty, $100 in USDC."
+    },
+    {
+      "date": "2026-12-03",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Flooweur/still-water",
+      "url": "https://github.com/Flooweur/still-water",
+      "snippet": "Stars:0 | A serene dithered Claude Code desktop theme: a wildflower meadow whose light follows the real sun"
+    },
+    {
+      "date": "2026-12-03",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "erancha/meters-tracker",
+      "url": "https://github.com/erancha/meters-tracker",
+      "snippet": "Stars:0 | 🌐 In production 🌐 Serverless Hebrew LLM chat for meter billing: a Claude or OpenAI vision model reads water and power meters from photos; once the owner confirms, each apartment is billed for its consumption, with an emailed PDF report. Lambda, API Gateway, DynamoDB, SES, S3+CloudFront, SAM; React + TypeScript SPA with Cognito Google sign-in."
     }
   ]
 }

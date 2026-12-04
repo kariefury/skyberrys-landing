@@ -11159,6 +11159,76 @@
       "title": "erancha/meters-tracker",
       "url": "https://github.com/erancha/meters-tracker",
       "snippet": "Stars:0 | 🌐 In production 🌐 Serverless Hebrew LLM chat for meter billing: a Claude or OpenAI vision model reads water and power meters from photos; once the owner confirms, each apartment is billed for its consumption, with an emailed PDF report. Lambda, API Gateway, DynamoDB, SES, S3+CloudFront, SAM; React + TypeScript SPA with Cognito Google sign-in."
+    },
+    {
+      "date": "2026-12-04",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "SindhuVattimalla/VOIS_AI-ML_Project",
+      "url": "https://github.com/SindhuVattimalla/VOIS_AI-ML_Project",
+      "snippet": "Stars:0 | Predicting Water Potability Through Machine Learning for Smarter Water Quality Analysis"
+    },
+    {
+      "date": "2026-12-04",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "thakursejal/VOIS-Water-Quality-Prediction",
+      "url": "https://github.com/thakursejal/VOIS-Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning project for Water Quality Prediction and Analysis using Python and classification algorithms."
+    },
+    {
+      "date": "2026-12-04",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "adityarawat-05/water-quality-prediction",
+      "url": "https://github.com/adityarawat-05/water-quality-prediction",
+      "snippet": "Stars:0 | Machine Learning based Water Quality Prediction and Analysis using Logistic Regression, Decision Tree and Random Forest."
+    },
+    {
+      "date": "2026-12-04",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "dommataraviteja06-lang/VOIS-Water-Quality-Prediction",
+      "url": "https://github.com/dommataraviteja06-lang/VOIS-Water-Quality-Prediction",
+      "snippet": "Stars:0 | Water Quality Prediction and Analysis using Machine Learning - VOIS AICTE Batch 2 (2026-2027)."
+    },
+    {
+      "date": "2026-12-04",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "AnetColin/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/AnetColin/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Machine learning-based water quality prediction and analysis using Python and Scikit-learn."
+    },
+    {
+      "date": "2026-12-04",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Aayush9-spec/VOIS-Water-Quality-Prediction",
+      "url": "https://github.com/Aayush9-spec/VOIS-Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning project for water potability prediction and analysis using Python, Pandas and Scikit-learn."
+    },
+    {
+      "date": "2026-12-04",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "layzyoldman/greenwash",
+      "url": "https://github.com/layzyoldman/greenwash",
+      "snippet": "Stars:0 | The sustainability report your AI provider forgot to publish: water, CO2e and energy of your Claude usage."
     }
   ]
 }

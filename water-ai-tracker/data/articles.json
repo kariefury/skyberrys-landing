@@ -11229,6 +11229,136 @@
       "title": "layzyoldman/greenwash",
       "url": "https://github.com/layzyoldman/greenwash",
       "snippet": "Stars:0 | The sustainability report your AI provider forgot to publish: water, CO2e and energy of your Claude usage."
+    },
+    {
+      "date": "2026-12-05",
+      "company": "google",
+      "model_family": null,
+      "model_variant": null,
+      "source": "newsapi",
+      "title": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion",
+      "url": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html",
+      "snippet": "The AI boom depends on land availability and electricity and water supply so much that it has become an election issue amid community resistance against massive data centers. Access to the grid to power computers and water to cool systems has become a key con…"
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "bibiayeshah2007-lang/aquasential-water-management",
+      "url": "https://github.com/bibiayeshah2007-lang/aquasential-water-management",
+      "snippet": "Stars:0 | Repository Name: `aquasentinel-water-management`  Description: An AI-powered water intelligence and management platform that enables citizens to report water-related issues, track water supply schedules, identify potential contamination hotspots, and helps municipal authorities manage complaints and water resources efficiently using AWS cloud servi"
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Nayana00110/Water-quality-prediction-model",
+      "url": "https://github.com/Nayana00110/Water-quality-prediction-model",
+      "snippet": "Stars:0 | Machine learning project that predicts water potability from 9 chemical measurements. Compares Logistic Regression, Decision Tree and Random Forest with leakage-safe pipelines, class-imbalance handling and feature importance analysis."
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "joephilip042-arch/Water-Quality-Prediction",
+      "url": "https://github.com/joephilip042-arch/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning Project for Water Potability Prediction and Analysis"
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Mohamed-Vadhuth/VOIS_Water_Quality_Prediction",
+      "url": "https://github.com/Mohamed-Vadhuth/VOIS_Water_Quality_Prediction",
+      "snippet": "Stars:0 | VOIS AICTE Internship Major Project: Water Quality Prediction and Analysis using Machine Learning (Logistic Regression, Decision Tree, Random Forest)"
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "adhiraieshwari/Water-Quality-Prediction",
+      "url": "https://github.com/adhiraieshwari/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Water Quality Prediction and Analysis Using Machine Learning – Data preprocessing, visualization, model training, evaluation, and prediction."
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "li4pun/VOIS-Water-Quality-Prediction",
+      "url": "https://github.com/li4pun/VOIS-Water-Quality-Prediction",
+      "snippet": "Stars:0 | Water Quality Prediction and Analysis using Machine Learning – VOIS  Internship Project. "
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "NehaBasheer5/AquaSense-AI",
+      "url": "https://github.com/NehaBasheer5/AquaSense-AI",
+      "snippet": "Stars:0 | Machine Learning-Based Water Quality Prediction Web Application"
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Chirag264/Water-Quality-Prediction",
+      "url": "https://github.com/Chirag264/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning classification system and interactive Streamlit web app to predict water potability using chemical and physical properties (VOIS AICTE Batch 2 Major Project)."
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "lakshya2911/Water-Quality-Potability-Prediction",
+      "url": "https://github.com/lakshya2911/Water-Quality-Potability-Prediction",
+      "snippet": "Stars:0 | Water Potability Checker is a Streamlit web app that predicts whether water is safe to drink. Enter nine quality measurements such as pH, hardness, chloramines and turbidity, and two machine learning models, Random Forest and SVM, return a verdict with probability. It also shows accuracy, confusion matrices and a dataset preview. Uses scikit-learn."
+    },
+    {
+      "date": "2026-12-05",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "ZarinAnjum/AquAlert",
+      "url": "https://github.com/ZarinAnjum/AquAlert",
+      "snippet": "Stars:0 | AquAlert is an AI-powered water monitoring system that tracks real-time water quality parameters like pH, iron, and bacterial levels. It uses smart sensors and an integrated mobile app to send instant alerts and reports, helping residents and service providers ensure clean, safe water for everyone."
+    },
+    {
+      "date": "2026-12-05",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": "claude-generic",
+      "source": "github",
+      "title": "water-rha-nz/nz-suburb-water-sources",
+      "url": "https://github.com/water-rha-nz/nz-suburb-water-sources",
+      "snippet": "Stars:0 | Explore NZ Suburb Water: source bibliography for NZ suburb-level water-demand variables (BibTeX + CSV). Vibecoded using Claude Opus 5.5; reference with caution."
+    },
+    {
+      "date": "2026-12-05",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "MuhammadAhmadZia/ai-carbon-report",
+      "url": "https://github.com/MuhammadAhmadZia/ai-carbon-report",
+      "snippet": "Stars:0 | Turn LLM usage logs into an energy, carbon and water report. Free, open source (npm), with an agent skill for Claude Code, Codex and Cursor."
     }
   ]
 }

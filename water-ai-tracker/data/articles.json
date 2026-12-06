@@ -11359,6 +11359,96 @@
       "title": "MuhammadAhmadZia/ai-carbon-report",
       "url": "https://github.com/MuhammadAhmadZia/ai-carbon-report",
       "snippet": "Stars:0 | Turn LLM usage logs into an energy, carbon and water report. Free, open source (npm), with an agent skill for Claude Code, Codex and Cursor."
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "vishwapatel8414/Water-Quality-Prediction",
+      "url": "https://github.com/vishwapatel8414/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Water Quality Prediction and Analysis using Machine Learning"
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Bhargavi9006/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/Bhargavi9006/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Water Quality Prediction and Analysis using Machine Learning"
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "joyroy9454/water-quality-prediction",
+      "url": "https://github.com/joyroy9454/water-quality-prediction",
+      "snippet": "Stars:0 | Machine learning project for water potability prediction and analysis using Python and Scikit-learn."
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "HansikaBalla/AquaCheck-Water-Quality-Prediction",
+      "url": "https://github.com/HansikaBalla/AquaCheck-Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine learning-based water potability prediction system with an interactive Streamlit dashboard."
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "abijna27/Smart_Water_Quality_Classification",
+      "url": "https://github.com/abijna27/Smart_Water_Quality_Classification",
+      "snippet": "Stars:0 | An end to end machine learning application for water potability prediction using Python and Streamlit."
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "SantanuSiuu4/water-quality-prediction",
+      "url": "https://github.com/SantanuSiuu4/water-quality-prediction",
+      "snippet": "Stars:0 | Machine Learning project for predicting water potability using Logistic Regression, Decision Tree, and Random Forest."
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "123pawarkhushi-spec/water-quality-prediction",
+      "url": "https://github.com/123pawarkhushi-spec/water-quality-prediction",
+      "snippet": "Stars:0 | Machine Learning project for water quality analysis and potability prediction using Python."
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "yashgode01/VOIS_major-project_water-quality-prediction_AI-ML",
+      "url": "https://github.com/yashgode01/VOIS_major-project_water-quality-prediction_AI-ML",
+      "snippet": "Stars:0 | Machine learning project to predict water potability using Logistic Regression, Decision Tree and Random Forest classification algorithms."
+    },
+    {
+      "date": "2026-12-06",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "sagork/engineering-management-water-quality-ml",
+      "url": "https://github.com/sagork/engineering-management-water-quality-ml",
+      "snippet": "Stars:0 | Python machine learning pipeline for water quality analysis and engineering management decision support."
     }
   ]
 }

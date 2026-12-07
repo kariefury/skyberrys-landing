@@ -11449,6 +11449,126 @@
       "title": "sagork/engineering-management-water-quality-ml",
       "url": "https://github.com/sagork/engineering-management-water-quality-ml",
       "snippet": "Stars:0 | Python machine learning pipeline for water quality analysis and engineering management decision support."
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "rashi805/Water-Quality-Prediction-Analysis",
+      "url": "https://github.com/rashi805/Water-Quality-Prediction-Analysis",
+      "snippet": "Stars:0 | Water Quality Prediction and Analysis using Machine Learning and Streamlit."
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "ndigvijesh/Water-Quality-Prediction",
+      "url": "https://github.com/ndigvijesh/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning project to predict water potability using Python."
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "neema-rose/water-quality-prediction-and-analysis",
+      "url": "https://github.com/neema-rose/water-quality-prediction-and-analysis",
+      "snippet": "Stars:0 | A machine learning project that analyses water quality parameters and predicts drinking water potability using seven machine learning algorithms."
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "shrutiscoding/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/shrutiscoding/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | VOIS AICTE Major Project - Water Quality Prediction and Analysis using Machine Learning"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "bibekpanda2006/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/bibekpanda2006/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Machine learning-based water quality prediction using Logistic Regression, Decision Tree, and Random Forest algorithms."
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "LOKESH055/water-quality-prediction-ml",
+      "url": "https://github.com/LOKESH055/water-quality-prediction-ml",
+      "snippet": "Stars:0 | Machine Learning project to predict water potability using water quality measurements and classification algorithms."
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "keerthika006/Water-Quality-Prediction-System",
+      "url": "https://github.com/keerthika006/Water-Quality-Prediction-System",
+      "snippet": "Stars:0 | A Machine Learning-based application to predict water potability using Python, Scikit-learn and Streamlit."
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "dilip6800/AquaSense-ML",
+      "url": "https://github.com/dilip6800/AquaSense-ML",
+      "snippet": "Stars:0 | Smart Water Quality Monitoring using Explainable Machine Learning"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "meshumpatel2002-a11y/water_Quality_Prediction",
+      "url": "https://github.com/meshumpatel2002-a11y/water_Quality_Prediction",
+      "snippet": "Stars:0 | water Quality Prediction and Analysis using Machine Learning "
+    },
+    {
+      "date": "2026-12-07",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "darkxander/EnergIA",
+      "url": "https://github.com/darkxander/EnergIA",
+      "snippet": "Stars:0 | What your AI usage amounts to, in energy, CO₂, water and euros"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "derdennis1012/unofficial-weightwatchers-mcp",
+      "url": "https://github.com/derdennis1012/unofficial-weightwatchers-mcp",
+      "snippet": "Stars:0 | Unofficial WeightWatchers MCP server, CLI, Node library and HTTP API: points, diary, own recipes and foods, water and activity for Claude, Cursor and VS Code"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "aakreety/water-quality-prediction",
+      "url": "https://github.com/aakreety/water-quality-prediction",
+      "snippet": "Stars:0 | Water quality (pH) prediction with Random Forest and a FAISS + Claude RAG assistant with evaluation tests"
     }
   ]
 }

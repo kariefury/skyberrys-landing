@@ -11569,6 +11569,146 @@
       "title": "aakreety/water-quality-prediction",
       "url": "https://github.com/aakreety/water-quality-prediction",
       "snippet": "Stars:0 | Water quality (pH) prediction with Random Forest and a FAISS + Claude RAG assistant with evaluation tests"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "NiharikaDhote/JANVOX-AI",
+      "url": "https://github.com/NiharikaDhote/JANVOX-AI",
+      "snippet": "Stars:0 | Platform to enhance the people daily problems like garbage collection ,water supply etc"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "ashwinibasappapudri-byte/jalsetu-smart-water-management",
+      "url": "https://github.com/ashwinibasappapudri-byte/jalsetu-smart-water-management",
+      "snippet": "Stars:0 | Smart Water Supply Management System with AI-powered monitoring and complaint management. Visibility"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "siddharth29064-AIML/Water-Quality-Prediction-ML",
+      "url": "https://github.com/siddharth29064-AIML/Water-Quality-Prediction-ML",
+      "snippet": "Stars:0 | Water quality prediction using machine learning and Streamlit."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "riyanshigaur8-ai/Water-Quality-Prediction",
+      "url": "https://github.com/riyanshigaur8-ai/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning-based Water Quality Prediction using Python, Scikit-learn and Streamlit."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "tanvi3006/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/tanvi3006/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Machine Learning project for water quality prediction and analysis"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "prashanthakur88/Water-Quality-Prediction",
+      "url": "https://github.com/prashanthakur88/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning Project for water quality prediction using Python and Scikit-Leaarn."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Sudarshan-ngd/water-quality-prediction",
+      "url": "https://github.com/Sudarshan-ngd/water-quality-prediction",
+      "snippet": "Stars:0 | VOIS AICTE major project: water potability classification with reproducible machine learning analysis."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "lokeshnalluru15/Water-Quality-Prediction-ML",
+      "url": "https://github.com/lokeshnalluru15/Water-Quality-Prediction-ML",
+      "snippet": "Stars:0 | Water quality prediction using machine learning."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "savankrs/Water_Quality_Prediction",
+      "url": "https://github.com/savankrs/Water_Quality_Prediction",
+      "snippet": "Stars:0 | Water Quality Prediction using Machine Learning"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "venkatasairamn596-code/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/venkatasairamn596-code/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Machine learning project for water potability prediction using Python."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "rajeshagiri012-cpu/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/rajeshagiri012-cpu/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Machine learning project for water quality analysis and potability prediction."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Hunter1877/tokentally",
+      "url": "https://github.com/Hunter1877/tokentally",
+      "snippet": "Stars:1 | A usage panel for Claude Code: tokens, estimated API cost, rough carbon and water, streaks and an activity calendar."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "weezah/git-swole",
+      "url": "https://github.com/weezah/git-swole",
+      "snippet": "Stars:0 | Get swole while Claude cooks: a Claude Code mod for balanced exercise and water breaks"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "wesleyribeirobarbosa/mcp-server",
+      "url": "https://github.com/wesleyribeirobarbosa/mcp-server",
+      "snippet": "Stars:1 | Smart city MCP server: lets Claude, Copilot and Cursor query street lights, water and gas meters in MongoDB time series. 12 read-only analytics tools."
     }
   ]
 }

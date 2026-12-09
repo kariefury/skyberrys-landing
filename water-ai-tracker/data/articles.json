@@ -11709,6 +11709,146 @@
       "title": "wesleyribeirobarbosa/mcp-server",
       "url": "https://github.com/wesleyribeirobarbosa/mcp-server",
       "snippet": "Stars:1 | Smart city MCP server: lets Claude, Copilot and Cursor query street lights, water and gas meters in MongoDB time series. 12 read-only analytics tools."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "bezsonny/ewqi-structured-missingness",
+      "url": "https://github.com/bezsonny/ewqi-structured-missingness",
+      "snippet": "Stars:0 | Reproducible Python research software for entropy-weighted hydrochemical water quality assessment, machine learning-based imputation, and reliability-aware monitoring under structured missingness."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "tanushri-mech/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/tanushri-mech/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Machine learning project to analyse water quality parameters and predict water potability using Python, Pandas, Matplotlib, Seaborn and Scikit-learn."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "MABU-CHAND/VOIS_MAJ_PROJECT_MABU_CAND_SHAIK",
+      "url": "https://github.com/MABU-CHAND/VOIS_MAJ_PROJECT_MABU_CAND_SHAIK",
+      "snippet": "Stars:0 | A Machine Learning project that predicts water potability (drinking water suitability) using water quality parameters. Includes data cleaning, Exploratory Data Analysis (EDA), visualization, and classification using Logistic Regression, Decision Tree, and Random Forest algorithms."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "MABU-CHAND/VOIS_MAJOR_PROJECT_MABU_CHAND_SHAIK",
+      "url": "https://github.com/MABU-CHAND/VOIS_MAJOR_PROJECT_MABU_CHAND_SHAIK",
+      "snippet": "Stars:0 | A Machine Learning project that predicts water potability (drinking water suitability) using water quality parameters. Includes data cleaning, Exploratory Data Analysis (EDA), visualization, and classification using Logistic Regression, Decision Tree, and Random Forest algorithms."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "DeenaDine/SMOTE-Water-Quality-Prediction",
+      "url": "https://github.com/DeenaDine/SMOTE-Water-Quality-Prediction",
+      "snippet": "Stars:0 | A Machine Learning-based Water Quality Prediction project using SMOTE for handling class imbalance and ensemble classification models for accurate water quality assessment."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "shivamthakur108/Water-Quality-Prediction",
+      "url": "https://github.com/shivamthakur108/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Water Potability Prediction using Machine Learning – VOIS AICTE Project"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "anandprajapati-tech/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/anandprajapati-tech/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | An End-to-End Machine Learning Project for Water Quality Analysis and Potability Prediction using Python, Data Visualization, and Predictive Modeling. Developed as part of the Edunet Foundation VOIS Internship Program in Collaboration with AICTE."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Rohanchalluri/Water-Potability-Test",
+      "url": "https://github.com/Rohanchalluri/Water-Potability-Test",
+      "snippet": "Stars:0 | A Machine Learning binary classification project that analyses 9 physical and chemical water-quality measurements to predict whether a water sample is Potable (1) or Non-Potable (0)."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "amitpatel121121/Water-for-Future",
+      "url": "https://github.com/amitpatel121121/Water-for-Future",
+      "snippet": "Stars:0 | Our project uses Artificial Intelligence (AI) and smart technology to save drinking water and prevent wastage. It monitors water usage, detects possible leaks, alerts users, and provides smart water-saving suggestions. Our goal is to protect clean water and create a sustainable future.  💧 Save Every Drop, Save Every Life!"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Lokeshwari624/VIZHI",
+      "url": "https://github.com/Lokeshwari624/VIZHI",
+      "snippet": "Stars:0 | VIZHI is an AI-powered Smart Village Water Management Platform for real-time water quality monitoring, overhead tank management, cleaning schedules, and intelligent insights. It helps residents and Panchayat Heads ensure safe water, track maintenance, and improve rural water management."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "liudq38-arch/daylog-mac",
+      "url": "https://github.com/liudq38-arch/daylog-mac",
+      "snippet": "Stars:0 | Mac daily logging: one-key taps, water/toilet/meal reminders, activity + screenshots via Hammerspoon, nightly summary by Claude"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "ngoulongkam/water-prep",
+      "url": "https://github.com/ngoulongkam/water-prep",
+      "snippet": "Stars:0 | A small Android app built with Claude, it works out how much Biological Enhancer and Water Conditioner to add to a water tank when preparing it for our turtles."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "github",
+      "title": "codingpass-ai/codingpass-verify",
+      "url": "https://github.com/codingpass-ai/codingpass-verify",
+      "snippet": "Stars:0 | Chrome extension that checks whether an AI API relay is watered down: swapped models, stripped features, inflated token counts, truncated context. Supports Claude, OpenAI, Gemini and Chinese models (DeepSeek, Kimi, GLM, MiniMax). Runs in your browser; your API key goes straight to the relay. Based on Veridrop (AGPL-3.0)."
+    },
+    {
+      "date": "2026-12-09",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Sputed/Water-in-motion",
+      "url": "https://github.com/Sputed/Water-in-motion",
+      "snippet": "Stars:0 | Water, in motion is an educational HTML website, using 3D shapes , and physics simulation, by Claude."
     }
   ]
 }

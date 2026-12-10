@@ -11849,6 +11849,76 @@
       "title": "Sputed/Water-in-motion",
       "url": "https://github.com/Sputed/Water-in-motion",
       "snippet": "Stars:0 | Water, in motion is an educational HTML website, using 3D shapes , and physics simulation, by Claude."
+    },
+    {
+      "date": "2026-12-10",
+      "company": "openai",
+      "model_family": "sora",
+      "model_variant": "sora",
+      "source": "github",
+      "title": "AyeshaBanoo/SensorAI",
+      "url": "https://github.com/AyeshaBanoo/SensorAI",
+      "snippet": "Stars:0 | Time-series anomaly detection on water quality sensor data using machine learning."
+    },
+    {
+      "date": "2026-12-10",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "jalaja-tech/water-quality-prediction-and-analysis",
+      "url": "https://github.com/jalaja-tech/water-quality-prediction-and-analysis",
+      "snippet": "Stars:0 | End-to-end Machine Learning classification model built to predict water potability from chemical and physical parameters."
+    },
+    {
+      "date": "2026-12-10",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Ankur-TechCode05/Water-Quality-Prediction-Analysis",
+      "url": "https://github.com/Ankur-TechCode05/Water-Quality-Prediction-Analysis",
+      "snippet": "Stars:0 | Machine Learning Project for Water Quality Prediction and Analysis using Python"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "G-coding/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/G-coding/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Machine Learning project for predicting water potability using water quality parameters."
+    },
+    {
+      "date": "2026-12-10",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "vaibhavt2c/Water-Quality-Prediction-Analysis-ML",
+      "url": "https://github.com/vaibhavt2c/Water-Quality-Prediction-Analysis-ML",
+      "snippet": "Stars:0 | End-to-end machine learning pipeline to predict water potability from physicochemical measurements using Scikit-Learn, handling missing data and class imbalance without leakage."
+    },
+    {
+      "date": "2026-12-10",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "marriamcodes/AquaMind-UAE-by-Darakht",
+      "url": "https://github.com/marriamcodes/AquaMind-UAE-by-Darakht",
+      "snippet": "Stars:0 | AquaMind UAE: AI system that detects water leaks inside older UAE buildings, cleans greywater with algae and softening, and reuses it for toilets, gardens and cooling, cutting desalinated water use by 38% in a 90 day simulated pilot."
+    },
+    {
+      "date": "2026-12-10",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "kat-titter/vanitas-veritas",
+      "url": "https://github.com/kat-titter/vanitas-veritas",
+      "snippet": "Stars:0 | vanitas veritas (2026): no water, no dream. A dry steel sink plugged into the wall, a touch screen in its bowl; its water is electricity, a GPU dreaming vanitas still lifes. Code and docs 100% AI, by Claude Code."
     }
   ]
 }

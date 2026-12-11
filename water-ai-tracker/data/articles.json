@@ -11919,6 +11919,76 @@
       "title": "kat-titter/vanitas-veritas",
       "url": "https://github.com/kat-titter/vanitas-veritas",
       "snippet": "Stars:0 | vanitas veritas (2026): no water, no dream. A dry steel sink plugged into the wall, a touch screen in its bowl; its water is electricity, a GPU dreaming vanitas still lifes. Code and docs 100% AI, by Claude Code."
+    },
+    {
+      "date": "2026-12-11",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "SaraDongre/Smart-Irrigation-System",
+      "url": "https://github.com/SaraDongre/Smart-Irrigation-System",
+      "snippet": "Stars:0 | An accessible AI web platform for precision agriculture that optimizes irrigation schedules based on real-time environmental, soil, and water supply parameters to prevent water wastage."
+    },
+    {
+      "date": "2026-12-11",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "yashaswia-oss/techbharat-water-intelligence",
+      "url": "https://github.com/yashaswia-oss/techbharat-water-intelligence",
+      "snippet": "Stars:0 | AI-Based Water Demand, Supply and Storage Optimisation"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Nuwanthi608/HydroPredict-Copy",
+      "url": "https://github.com/Nuwanthi608/HydroPredict-Copy",
+      "snippet": "Stars:0 | AI-powered water quality monitoring and prediction system using Machine Learning. Includes water potability classification, anomaly detection, clustering, explainable AI, analytics dashboard and water sample management."
+    },
+    {
+      "date": "2026-12-11",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Lega-19/EDGE-AI-BASED-AUTONOMOUS-SOLAR-PANEL-DEFECT-AND-DUST-DETECTION-SYSTEM-",
+      "url": "https://github.com/Lega-19/EDGE-AI-BASED-AUTONOMOUS-SOLAR-PANEL-DEFECT-AND-DUST-DETECTION-SYSTEM-",
+      "snippet": "Stars:0 | An IoT-based solar panel monitoring and maintenance system that monitors panel voltage, detects dust, performs automatic water-based cleaning, and tracks sunlight using servo motors. Includes LCD monitoring and a WiFi-enabled web interface for remote monitoring and manual control."
+    },
+    {
+      "date": "2026-12-11",
+      "company": "xai",
+      "model_family": "grok",
+      "model_variant": "grok-generic",
+      "source": "github",
+      "title": "Yxonyx/vibe-water",
+      "url": "https://github.com/Yxonyx/vibe-water",
+      "snippet": "Stars:0 | 💧 Your tokens are thirsty. A tiny desktop firefighter for Claude Code, Codex and Grok Build. Local token tracking, estimated water, questionable jokes."
+    },
+    {
+      "date": "2026-12-11",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "luisxavierxd/unreal-claude-engine",
+      "url": "https://github.com/luisxavierxd/unreal-claude-engine",
+      "snippet": "Stars:0 | Skill: build and render Unreal Engine 5.8 scenes from an AI agent — Unreal MCP + remote Python, Fab, terrain, water, PCG, Nanite foliage, Movie Render Queue"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "JoseChipanaTica/contourcast",
+      "url": "https://github.com/JoseChipanaTica/contourcast",
+      "snippet": "Stars:0 | Drop in a GPX track, get a narrated 3D flyover: AI calls out the climbs, false summits and water stops."
     }
   ]
 }

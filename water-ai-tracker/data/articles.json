@@ -11989,6 +11989,76 @@
       "title": "JoseChipanaTica/contourcast",
       "url": "https://github.com/JoseChipanaTica/contourcast",
       "snippet": "Stars:0 | Drop in a GPX track, get a narrated 3D flyover: AI calls out the climbs, false summits and water stops."
+    },
+    {
+      "date": "2026-12-12",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "2420030785-vasavi/AquaMind-AI",
+      "url": "https://github.com/2420030785-vasavi/AquaMind-AI",
+      "snippet": "Stars:0 | Smart Water Supply & Leakage Management Platform"
+    },
+    {
+      "date": "2026-12-12",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "MansiMane275/groundwater-contamination-risk-prediction",
+      "url": "https://github.com/MansiMane275/groundwater-contamination-risk-prediction",
+      "snippet": "Stars:0 | A Machine Learning classification project using Logistic Regression to predict groundwater contamination risk based on water quality parameters through data preprocessing, exploratory data analysis, and model evaluation."
+    },
+    {
+      "date": "2026-12-12",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "bithalpadhiary514-rgb/water-potability-prediction",
+      "url": "https://github.com/bithalpadhiary514-rgb/water-potability-prediction",
+      "snippet": "Stars:0 | Water quality prediction and analysis using machine learning (VOIS AICTE Major Project)"
+    },
+    {
+      "date": "2026-12-12",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "muskanshaik9211-png/Water_Quality_Prediction",
+      "url": "https://github.com/muskanshaik9211-png/Water_Quality_Prediction",
+      "snippet": "Stars:0 | machine learning project for water potability prediction"
+    },
+    {
+      "date": "2026-12-12",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "PriyaAgrawalla2311/Water-Quality-Prediction",
+      "url": "https://github.com/PriyaAgrawalla2311/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Water Quality Prediction and Analysis using Machine Learning and Streamlit"
+    },
+    {
+      "date": "2026-12-12",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "robinsjovoll/watercooler-agents",
+      "url": "https://github.com/robinsjovoll/watercooler-agents",
+      "snippet": "Stars:0 | Watercooler for Claude Code: a mark on your avatar while your agent works, waits for you, or is done."
+    },
+    {
+      "date": "2026-12-12",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Jayvinz/amazing-software-team",
+      "url": "https://github.com/Jayvinz/amazing-software-team",
+      "snippet": "Stars:0 | One software-team SOP (PRD → architecture → code → test) for CodeBuddy, Claude Code, opencode and omp, with six swappable naming systems: literal, wuxia, computing legends, Water Margin, Journey to the West, Dream of the Red Chamber."
     }
   ]
 }

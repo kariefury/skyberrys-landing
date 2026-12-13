@@ -12059,6 +12059,126 @@
       "title": "Jayvinz/amazing-software-team",
       "url": "https://github.com/Jayvinz/amazing-software-team",
       "snippet": "Stars:0 | One software-team SOP (PRD → architecture → code → test) for CodeBuddy, Claude Code, opencode and omp, with six swappable naming systems: literal, wuxia, computing legends, Water Margin, Journey to the West, Dream of the Red Chamber."
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "PSVManiTeja/water-quality-prediction-analysis",
+      "url": "https://github.com/PSVManiTeja/water-quality-prediction-analysis",
+      "snippet": "Stars:0 | Machine learning analysis of water potability using scikit-learn pipelines."
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Kh-sah/Water-Quality-Prediction-and-Analysis",
+      "url": "https://github.com/Kh-sah/Water-Quality-Prediction-and-Analysis",
+      "snippet": "Stars:0 | Machine Learning based Water Quality Prediction and Analysis"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "vaishnavi236701-design/Water_Quality_Prediction_and_Analysis",
+      "url": "https://github.com/vaishnavi236701-design/Water_Quality_Prediction_and_Analysis",
+      "snippet": "Stars:0 | A machine learning project to analyze water quality data and predict water potability."
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Sanjay20-AS/water-quality-prediction-and-analysis",
+      "url": "https://github.com/Sanjay20-AS/water-quality-prediction-and-analysis",
+      "snippet": "Stars:0 | A machine learning project for water potability prediction and analysis using Python, Scikit-learn, Logistic Regression, Decision Tree, and Random Forest."
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "priyanka-das07/Ground-water-Quality-prediction-",
+      "url": "https://github.com/priyanka-das07/Ground-water-Quality-prediction-",
+      "snippet": "Stars:0 | Developed a Machine Learning-based project to predict groundwater quality using chemical parameters. Implemented Linear Regression, XGBoost, KNN, and Bayesian Ridge algorithms. Used Python, Pandas, and Scikit-learn for data analysis and evaluated model performance using RMSE, MSE, MAE, and R² score."
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "kaustubhdeshmukh2006-oss/Water-Quality-Prediction",
+      "url": "https://github.com/kaustubhdeshmukh2006-oss/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning Based Water Potability Prediction"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Harsh-Aanand/Water-Quality-Prediction-and-_Analysis",
+      "url": "https://github.com/Harsh-Aanand/Water-Quality-Prediction-and-_Analysis",
+      "snippet": "Stars:0 | Using machine learning to predict water potability helps students understand how data-driven screening tools can support early analysis alongside traditional testing. "
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Raju1234raj/Water-Quality-Prediction-ML",
+      "url": "https://github.com/Raju1234raj/Water-Quality-Prediction-ML",
+      "snippet": "Stars:0 | Machine learning-based water quality prediction and analysis using Python, Scikit-learn, and Streamlit. Includes EDA, model comparison, and an interactive dark-theme dashboard."
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "UjwalDwivedi/cropwater",
+      "url": "https://github.com/UjwalDwivedi/cropwater",
+      "snippet": "Stars:0 | Deep learning on Sentinel-1/2 time series for crop-type mapping, growth-stage-aware moisture stress and 8-day irrigation advisory in India."
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "nafisazip/Athaar-AI-project",
+      "url": "https://github.com/nafisazip/Athaar-AI-project",
+      "snippet": "Stars:0 | 1. What it is Athar is a classical-AI decision-support tool that allocates limited treated greywater between data-center cooling, urban non-potable reuse (such as irrigation and cleaning), and storage. It models the problem as a Markov decision process with 108 states and solves it with value iteration. It recommends how to split the water.  "
+    },
+    {
+      "date": "2026-12-13",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "ashmityadav102005-cpu/AquaMind-AI",
+      "url": "https://github.com/ashmityadav102005-cpu/AquaMind-AI",
+      "snippet": "Stars:0 | AquaMind AI is an AI-powered water wastage detection and prediction system designed to identify unusual water consumption patterns, forecast potential wastage, and provide intelligent recommendations to conserve water. Built around UN Sustainable Development Goal 6 (Clean Water and Sanitation), it combines AI, data analytics, and predictive insight"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "stiddybuilds/ai-water-tracker",
+      "url": "https://github.com/stiddybuilds/ai-water-tracker",
+      "snippet": "Stars:1 | See how much water your Claude Code and/or Codex use takes, live, based on today's best real-world estimates. It drains a lake to fill containers, from a medicine cup to a public reserve."
     }
   ]
 }

@@ -12179,6 +12179,86 @@
       "title": "stiddybuilds/ai-water-tracker",
       "url": "https://github.com/stiddybuilds/ai-water-tracker",
       "snippet": "Stars:1 | See how much water your Claude Code and/or Codex use takes, live, based on today's best real-world estimates. It drains a lake to fill containers, from a medicine cup to a public reserve."
+    },
+    {
+      "date": "2026-12-14",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "EDILANCRAFT/calidad-agua-rio-bogota",
+      "url": "https://github.com/EDILANCRAFT/calidad-agua-rio-bogota",
+      "snippet": "Stars:0 | Análisis de la calidad del agua del Rio Bogotá, cuenca baja,  (flask, python, data-analysis, machine-learning, water-quality)"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Onkar2005a/ai-smart-water-guardian",
+      "url": "https://github.com/Onkar2005a/ai-smart-water-guardian",
+      "snippet": "Stars:0 | AI-powered self-adaptive water purification and quality prediction system using ESP32, FastAPI, React, SQL Server and machine learning."
+    },
+    {
+      "date": "2026-12-14",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "pradeep-isawasan/river-water-quality-decisions",
+      "url": "https://github.com/pradeep-isawasan/river-water-quality-decisions",
+      "snippet": "Stars:0 | Python code for evaluating the decision value of machine learning predictions in river water quality monitoring."
+    },
+    {
+      "date": "2026-12-14",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "maharshibandari/Machine-Learning-Projects",
+      "url": "https://github.com/maharshibandari/Machine-Learning-Projects",
+      "snippet": "Stars:0 | Six small machine-learning projects kept as they were written: engine failure prediction, airline predictive maintenance, water quality, facial recognition, a learning-recommendation system, and life expectancy after thoracic surgery."
+    },
+    {
+      "date": "2026-12-14",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Nightingale676/re-earth",
+      "url": "https://github.com/Nightingale676/re-earth",
+      "snippet": "Stars:0 | 🌍 An Unreal Engine adventure where you restore a damaged Indian city through clean energy, water management and biodiversity—with an offline AI advisor 🤖🌱"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Calobook/claude-plugin",
+      "url": "https://github.com/Calobook/claude-plugin",
+      "snippet": "Stars:0 | Ask about your own Calobook record: meals and nutrients, water, weight, workouts and steps, daily burn, weekly check-ins and your plan. Read only."
+    },
+    {
+      "date": "2026-12-14",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "tajhanson/verbrauch_app",
+      "url": "https://github.com/tajhanson/verbrauch_app",
+      "snippet": "Stars:0 | This repo is used for an app in which you can manage energy, water and heating consumptions. Build with claude."
+    },
+    {
+      "date": "2026-12-14",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "github",
+      "title": "P-SAM-SAHIL/water-extraction",
+      "url": "https://github.com/P-SAM-SAHIL/water-extraction",
+      "snippet": "Stars:0 | Three-pass Gemini API water quality extraction pipeline for academic PDFs"
     }
   ]
 }

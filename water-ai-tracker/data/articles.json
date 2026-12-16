@@ -12319,6 +12319,56 @@
       "title": "guillermollopis/soma-ai-footprint-plugin",
       "url": "https://github.com/guillermollopis/soma-ai-footprint-plugin",
       "snippet": "Stars:0 | SOMA AI Footprint: Claude plugin for sustainability consultants to estimate a client's AI energy, carbon and water use"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-2.5-flash",
+      "source": "semantic_scholar",
+      "title": "Chatbot Hibrida Gemini AI Berbasis React Native untuk Peternak Ikan Danau Maninjau",
+      "url": "https://www.semanticscholar.org/paper/a025baa572a7569bbce414fb4fc92fc8adf1953c",
+      "snippet": "Floating Net Cage (FNC) aquaculture in Lake Maninjau faces cage overcapacity, declining water quality, and mass fish deaths caused by upwelling, while extension services have limited reach. Existing fisheries chatbots are mostly retrieval-based and rigid, whereas purely generative chatbots are hard to control and prone to hallucination. This study proposes Ninau, an Android mobile chatbot with rul"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Bhavanish-Mantri/Water-Quality-Prediction",
+      "url": "https://github.com/Bhavanish-Mantri/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Machine Learning-based Water Quality Prediction and Analysis using Python and Scikit-learn."
+    },
+    {
+      "date": "2026-12-16",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "anuragrajput0963-lab/AquaSense-AI",
+      "url": "https://github.com/anuragrajput0963-lab/AquaSense-AI",
+      "snippet": "Stars:0 | AI-powered water quality classification and predictive analytics system using machine learning, Python and interactive dashboards."
+    },
+    {
+      "date": "2026-12-16",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "kevin-vasilescu/WidgetEz",
+      "url": "https://github.com/kevin-vasilescu/WidgetEz",
+      "snippet": "Stars:0 | A macOS water tracker with menu bar logging, an interactive widget and a Claude-powered widget creator that produces safe, validated widget specs."
+    },
+    {
+      "date": "2026-12-16",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "HamzaPM58/fitness",
+      "url": "https://github.com/HamzaPM58/fitness",
+      "snippet": "Stars:0 | iPhone app for tracking food, water, workouts and weigh-ins, with an MCP server for Claude. Expo, TypeScript, Supabase."
     }
   ]
 }

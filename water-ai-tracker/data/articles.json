@@ -12259,6 +12259,66 @@
       "title": "P-SAM-SAHIL/water-extraction",
       "url": "https://github.com/P-SAM-SAHIL/water-extraction",
       "snippet": "Stars:0 | Three-pass Gemini API water quality extraction pipeline for academic PDFs"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "wbw4121/Script_WQ_Prediction_Sentinel2_ML",
+      "url": "https://github.com/wbw4121/Script_WQ_Prediction_Sentinel2_ML",
+      "snippet": "Stars:0 | Script for satellite imagery (Sentinel 2) based water quality prediction using multi-algorithm machine learning"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Rishav-2589/Water-Quality-Prediction-",
+      "url": "https://github.com/Rishav-2589/Water-Quality-Prediction-",
+      "snippet": "Stars:0 | A machine learning project that predicts whether a water sample is potable (1) or non-potable (0) from nine chemical and physical measurements."
+    },
+    {
+      "date": "2026-12-16",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Subhankarnandi777/Water-Quality-Prediction-and-Analysis-Edunet",
+      "url": "https://github.com/Subhankarnandi777/Water-Quality-Prediction-and-Analysis-Edunet",
+      "snippet": "Stars:0 | Machine Learning-based Water Quality Prediction system that analyzes physicochemical parameters to classify water as potable or non-potable using Python, Pandas, NumPy, Seaborn, and Scikit-learn."
+    },
+    {
+      "date": "2026-12-16",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Kiranj13/crypto-dashboard.",
+      "url": "https://github.com/Kiranj13/crypto-dashboard.",
+      "snippet": "Stars:0 | Pulse is a smart health tracker built with FastAPI, SQLAlchemy (SQLite/PostgreSQL) and vanilla JS. Log meals, workouts, sleep, weight and water manually or by scanning receipts and labels with Claude vision, which auto-categorizes entries. It forecasts 7-day trends and includes an AI advisor offering personalized insights. Logic runs server-side."
+    },
+    {
+      "date": "2026-12-16",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Kiranj13/health-tracker",
+      "url": "https://github.com/Kiranj13/health-tracker",
+      "snippet": "Stars:0 | Pulse is a smart health tracker built with FastAPI, SQLAlchemy (SQLite/PostgreSQL) and vanilla JS. Log meals, workouts, sleep, weight and water manually or by scanning receipts and labels with Claude vision, which auto-categorizes entries. It forecasts 7-day trends and includes an AI advisor offering personalized insights. Logic runs server-side."
+    },
+    {
+      "date": "2026-12-16",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "guillermollopis/soma-ai-footprint-plugin",
+      "url": "https://github.com/guillermollopis/soma-ai-footprint-plugin",
+      "snippet": "Stars:0 | SOMA AI Footprint: Claude plugin for sustainability consultants to estimate a client's AI energy, carbon and water use"
     }
   ]
 }

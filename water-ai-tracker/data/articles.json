@@ -12369,6 +12369,46 @@
       "title": "HamzaPM58/fitness",
       "url": "https://github.com/HamzaPM58/fitness",
       "snippet": "Stars:0 | iPhone app for tracking food, water, workouts and weigh-ins, with an MCP server for Claude. Expo, TypeScript, Supabase."
+    },
+    {
+      "date": "2026-12-17",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "harisahmad66/AquaGuard",
+      "url": "https://github.com/harisahmad66/AquaGuard",
+      "snippet": "Stars:0 | Machine Learning Based Water Quality Prediction Application"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "max-try/water-glass",
+      "url": "https://github.com/max-try/water-glass",
+      "snippet": "Stars:0 | Feeds a phone widget: glasses of water a day of Claude use evaporates"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "smslavin/plant-rca",
+      "url": "https://github.com/smslavin/plant-rca",
+      "snippet": "Stars:0 | Replication of AgentRCA (arXiv 2607.22385) on a simulated water booster station: an LLM agent ranks root causes using a regime-matched twin with physics residuals, compared against raw data, stats-only, rule and supervised baselines."
+    },
+    {
+      "date": "2026-12-17",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Mmanobarathi/AI-Token-and-usage-coach",
+      "url": "https://github.com/Mmanobarathi/AI-Token-and-usage-coach",
+      "snippet": "Stars:0 | Browser extension that shows the energy, CO₂ and water of each ChatGPT and Claude message, and coaches you to use less."
     }
   ]
 }

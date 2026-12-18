@@ -12409,6 +12409,56 @@
       "title": "Mmanobarathi/AI-Token-and-usage-coach",
       "url": "https://github.com/Mmanobarathi/AI-Token-and-usage-coach",
       "snippet": "Stars:0 | Browser extension that shows the energy, CO₂ and water of each ChatGPT and Claude message, and coaches you to use less."
+    },
+    {
+      "date": "2026-12-18",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Akash-Chauhan-Dev/Waterborne-Disease-Risk-Prediction-Based-On-Machine-Learning-",
+      "url": "https://github.com/Akash-Chauhan-Dev/Waterborne-Disease-Risk-Prediction-Based-On-Machine-Learning-",
+      "snippet": "Stars:0 | Leakage-free ML pipeline for early waterborne disease risk prediction using physicochemical water-quality and lagged weather features. Benchmarks Logistic Regression, SVM, MLP, Random Forest, and Gradient Boosting with chronological splits and validation threshold tuning"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "yogavarsiniv/water-quality-prediction",
+      "url": "https://github.com/yogavarsiniv/water-quality-prediction",
+      "snippet": "Stars:0 | Water Quality Prediction Using Machine Learning"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "riteshpillay31-create/JalRakshak",
+      "url": "https://github.com/riteshpillay31-create/JalRakshak",
+      "snippet": "Stars:0 | AI-powered water risk detector for SDG 6 - Clean Water and Sanitation"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "MohamedSallam1234/wabag-rfq-automation",
+      "url": "https://github.com/MohamedSallam1234/wabag-rfq-automation",
+      "snippet": "Stars:0 | Turns water treatment tender documents into RFQ Excel packages and checks vendor offers against them. FastAPI, React, TypeScript, Claude via OpenRouter."
+    },
+    {
+      "date": "2026-12-18",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "smslavin/plant-compaction",
+      "url": "https://github.com/smslavin/plant-compaction",
+      "snippet": "Stars:0 | Replication of The Compaction Cliff (arXiv 2608.22752) on a water booster station: do safety rules survive repeated context compaction, and does Knowledge Triage keep them? Rule survival and operator go/no-go probes at 50/25/10% budgets."
     }
   ]
 }

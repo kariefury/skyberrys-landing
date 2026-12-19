@@ -12459,6 +12459,126 @@
       "title": "smslavin/plant-compaction",
       "url": "https://github.com/smslavin/plant-compaction",
       "snippet": "Stars:0 | Replication of The Compaction Cliff (arXiv 2608.22752) on a water booster station: do safety rules survive repeated context compaction, and does Knowledge Triage keep them? Rule survival and operator go/no-go probes at 50/25/10% budgets."
+    },
+    {
+      "date": "2026-12-19",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "MN-Guail/smart-irrigation-agent",
+      "url": "https://github.com/MN-Guail/smart-irrigation-agent",
+      "snippet": "Stars:0 | CS3081 AI project: a rule-based agent that shares a limited water supply between farms when sensor data may be wrong or missing."
+    },
+    {
+      "date": "2026-12-19",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "aich-live/aich-plumb",
+      "url": "https://github.com/aich-live/aich-plumb",
+      "snippet": "Stars:0 | Residential water supply and sanitary drainage sizing"
+    },
+    {
+      "date": "2026-12-19",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "malakmaher5679-ops/water-quality-ml-",
+      "url": "https://github.com/malakmaher5679-ops/water-quality-ml-",
+      "snippet": "Stars:0 | Prepared water quality and impurity data, then trained a machine learning model to analyze and predict water metrics."
+    },
+    {
+      "date": "2026-12-19",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "as23007/AQUA_GURAD_AI",
+      "url": "https://github.com/as23007/AQUA_GURAD_AI",
+      "snippet": "Stars:0 | AI_Powerd clean water monitoring"
+    },
+    {
+      "date": "2026-12-19",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "kit26sameeha/SDG-smart-water-monitoring-system-",
+      "url": "https://github.com/kit26sameeha/SDG-smart-water-monitoring-system-",
+      "snippet": "Stars:0 | Smart Water Monitoring System 💧  An IoT-based project that monitors water quality, detects leaks, prevents tank overflow, and reduces water wastage using smart sensors and AI.  Goal: Save water through smart monitoring and automation.  SDG 6 – Clean Water and Sanitation."
+    },
+    {
+      "date": "2026-12-19",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "kit26sharmithaasridaidsb-ctrl/SDG-smart-water-monitoring-system-",
+      "url": "https://github.com/kit26sharmithaasridaidsb-ctrl/SDG-smart-water-monitoring-system-",
+      "snippet": "Stars:0 | 💧 Smart Water Monitoring System  An IoT and AI-based project that monitors water quality, detects water leaks and prevents tank overflow.  Technologies: ESP32, IoT, AI, Sensors.  Goal: Reduce water wastage and support SDG 6 – Clean Water and Sanitation."
+    },
+    {
+      "date": "2026-12-19",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "kit26sharmithaasridaidsb-ctrl/SDG--SMART-WATER-MONITORING-SYSTEM-",
+      "url": "https://github.com/kit26sharmithaasridaidsb-ctrl/SDG--SMART-WATER-MONITORING-SYSTEM-",
+      "snippet": "Stars:0 | 💧 Smart Water Monitoring System  An IoT and AI-based project that monitors water quality, detects water leaks and prevents tank overflow.  Technologies: ESP32, IoT, AI, Sensors.  Goal: Reduce water wastage and support SDG 6 – Clean Water and Sanitation."
+    },
+    {
+      "date": "2026-12-19",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "github",
+      "title": "0xkvyk/waterbrr",
+      "url": "https://github.com/0xkvyk/waterbrr",
+      "snippet": "Stars:0 | Dehydrate bloated AI prompts locally so ChatGPT, Claude, and Gemini go brrr."
+    },
+    {
+      "date": "2026-12-19",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Deji3/stop-water",
+      "url": "https://github.com/Deji3/stop-water",
+      "snippet": "Stars:0 | Claudes plan"
+    },
+    {
+      "date": "2026-12-19",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "cc-code-examples/determined-waterbuffalo-982298",
+      "url": "https://github.com/cc-code-examples/determined-waterbuffalo-982298",
+      "snippet": "Stars:0 | TypeScript code example for the Claude Code challenge"
+    },
+    {
+      "date": "2026-12-19",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "alexus2mad/tidepool",
+      "url": "https://github.com/alexus2mad/tidepool",
+      "snippet": "Stars:0 | Evolution in a drop of water: an artificial-life ecosystem where neural-network creatures graze, hunt, and speciate in your browser. Built autonomously by Claude."
+    },
+    {
+      "date": "2026-12-19",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "dennislysenko/claude-footprint",
+      "url": "https://github.com/dennislysenko/claude-footprint",
+      "snippet": "Stars:0 | /footprint: the energy, carbon and water of your Claude Code usage, with honest error bars. A Claude Code + Codex plugin; reads local logs read-only, nothing leaves your machine."
     }
   ]
 }

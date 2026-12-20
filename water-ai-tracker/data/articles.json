@@ -12579,6 +12579,76 @@
       "title": "dennislysenko/claude-footprint",
       "url": "https://github.com/dennislysenko/claude-footprint",
       "snippet": "Stars:0 | /footprint: the energy, carbon and water of your Claude Code usage, with honest error bars. A Claude Code + Codex plugin; reads local logs read-only, nothing leaves your machine."
+    },
+    {
+      "date": "2026-12-20",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "lanka938591/JalTraceAI",
+      "url": "https://github.com/lanka938591/JalTraceAI",
+      "snippet": "Stars:0 | Water Supply Monitoring System"
+    },
+    {
+      "date": "2026-12-20",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "meghachitradurga25506-sudo/CivicLens-AI-fullstack",
+      "url": "https://github.com/meghachitradurga25506-sudo/CivicLens-AI-fullstack",
+      "snippet": "Stars:0 | CivicLens AI is an AI-powered civic complaint management system that helps citizens report public issues like potholes, waste, water supply, drainage, and streetlights. It uses AI for complaint classification, duplicate detection, and priority identification, improving transparency and efficient issue resolution."
+    },
+    {
+      "date": "2026-12-20",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "faheema-bio/Water-microbial-risk-baseline",
+      "url": "https://github.com/faheema-bio/Water-microbial-risk-baseline",
+      "snippet": "Stars:0 | Machine learning project for predicting bacterial contamination risk in drinking water and understanding working with python and libraries. Uses Python, pandas, and scikit-learn to clean public water quality records and test simple classification models using pH, chlorine, and turbidity data."
+    },
+    {
+      "date": "2026-12-20",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "indranimadugula/WaterTwin-Pharma-Wastewater-Digital-Twin",
+      "url": "https://github.com/indranimadugula/WaterTwin-Pharma-Wastewater-Digital-Twin",
+      "snippet": "Stars:0 | AI-powered Pharmaceutical Wastewater Digital Twin using Machine Learning, Random Forest, FastAPI, and 3D Visualization to predict water quality and support wastewater treatment."
+    },
+    {
+      "date": "2026-12-20",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "as23007/clean-water-aqua-gurad-ai-project",
+      "url": "https://github.com/as23007/clean-water-aqua-gurad-ai-project",
+      "snippet": "Stars:0 | AquaGuard AI – An AI-based water quality prediction website designed to help users understand water quality parameters and identify whether water may be suitable for drinking."
+    },
+    {
+      "date": "2026-12-20",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "as23007/clean-water-aqua-ai-project",
+      "url": "https://github.com/as23007/clean-water-aqua-ai-project",
+      "snippet": "Stars:0 | AI_Powerd clean water monitoring"
+    },
+    {
+      "date": "2026-12-20",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "MMGG00/waterway-assistant",
+      "url": "https://github.com/MMGG00/waterway-assistant",
+      "snippet": "Stars:0 | Customer Q&A assistant for a car wash register, built with FastAPI, Claude and Postgres. Personal project, not affiliated with Waterway."
     }
   ]
 }

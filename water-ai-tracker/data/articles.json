@@ -12649,6 +12649,86 @@
       "title": "MMGG00/waterway-assistant",
       "url": "https://github.com/MMGG00/waterway-assistant",
       "snippet": "Stars:0 | Customer Q&A assistant for a car wash register, built with FastAPI, Claude and Postgres. Personal project, not affiliated with Waterway."
+    },
+    {
+      "date": "2026-12-21",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "ocha-works/aurora-rescue-flight-dec20",
+      "url": "https://github.com/ocha-works/aurora-rescue-flight-dec20",
+      "snippet": "Stars:0 | Aurora Rescue — Fjord MedEvac: a seaplane rescue flight game with ring, supply-drop and water-landing missions. Built by an AI agent for make.fun's “Make the best flight game” bounty, $100 in USDC."
+    },
+    {
+      "date": "2026-12-21",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "akosimamora/aurora-rescue-kitewing",
+      "url": "https://github.com/akosimamora/aurora-rescue-kitewing",
+      "snippet": "Stars:0 | Aurora Rescue — Kitewing Medic: drop parachute supply pods on island pads, land on the lit water strip. Built by an AI agent for make.fun's \"Make the best flight game\" bounty, $100 in USDC."
+    },
+    {
+      "date": "2026-12-21",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "sadeghnejad1/Florida-Agricultural-Water-Quality-Twin",
+      "url": "https://github.com/sadeghnejad1/Florida-Agricultural-Water-Quality-Twin",
+      "snippet": "Stars:0 | Florida Agricultural Nutrient and Water Quality Digital Twin with EPA SWMM, USGS observations and machine learning"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "apurvakhandve-22/AquaGuard-AI-SDG6",
+      "url": "https://github.com/apurvakhandve-22/AquaGuard-AI-SDG6",
+      "snippet": "Stars:0 | AI-powered Clean Water Safety & Incident Reporting Assistant (SDG 6) built with Jotform AI Agents."
+    },
+    {
+      "date": "2026-12-21",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "ping2sachin/daily-accountability-tracker",
+      "url": "https://github.com/ping2sachin/daily-accountability-tracker",
+      "snippet": "Stars:0 | Daily accountability fitness tracker - meals, water, steps, weight, body measurements and Day/Week/Month analysis with buddy summaries. Fork and onboard natively in Muse or Claude; no backend, data stays in your own sandbox."
+    },
+    {
+      "date": "2026-12-21",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "CageTV/Effects-11-Claude",
+      "url": "https://github.com/CageTV/Effects-11-Claude",
+      "snippet": "Stars:0 | Effects 11 Claude - Nymphs Effect 11 preset with a vibrance layer, bloom cap and softer water reflection (Community Shaders preset pack)"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "zayansalman/brew-secretary",
+      "url": "https://github.com/zayansalman/brew-secretary",
+      "snippet": "Stars:0 | Claude Code skill for pour-over coffee: V60 recipes adapted to your grinder, water and beans, then fixed one change at a time by taste"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "ASEIcode/AutoConjure",
+      "url": "https://github.com/ASEIcode/AutoConjure",
+      "snippet": "Stars:0 | WoW Forever mage addon: conjure water, food, gems and buffs by scrolling. Built with Claude Code."
     }
   ]
 }

@@ -12729,6 +12729,86 @@
       "title": "ASEIcode/AutoConjure",
       "url": "https://github.com/ASEIcode/AutoConjure",
       "snippet": "Stars:0 | WoW Forever mage addon: conjure water, food, gems and buffs by scrolling. Built with Claude Code."
+    },
+    {
+      "date": "2026-12-22",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Aishwitha1105/AI-GIS-Water-Supply-Network",
+      "url": "https://github.com/Aishwitha1105/AI-GIS-Water-Supply-Network",
+      "snippet": "Stars:0 | "
+    },
+    {
+      "date": "2026-12-22",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "FedericoGGM/ica-water-quality-ml",
+      "url": "https://github.com/FedericoGGM/ica-water-quality-ml",
+      "snippet": "Stars:0 | End-to-end machine learning analysis of Río de La Plata water quality, combining physicochemical, census,  and Sentinel-2 satellite data to predict the Water Quality Index (ICA)."
+    },
+    {
+      "date": "2026-12-22",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "nishayadav96/Water-Quality-Prediction",
+      "url": "https://github.com/nishayadav96/Water-Quality-Prediction",
+      "snippet": "Stars:0 | Water Quality Prediction using Machine Learning"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "github",
+      "title": "TheMattHub/footprint",
+      "url": "https://github.com/TheMattHub/footprint",
+      "snippet": "Stars:0 | An environmental receipt for your AI coding tokens: estimated energy, water and CO2e from Claude Code, Codex CLI and Gemini CLI, with gentle or evil commentary and pixel-art pop-ups. Local only, zero tokens by default."
+    },
+    {
+      "date": "2026-12-22",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "blackKittys3890/water-claude",
+      "url": "https://github.com/blackKittys3890/water-claude",
+      "snippet": "Stars:0 | "
+    },
+    {
+      "date": "2026-12-22",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "CageTV/Effects-11-Nymphs",
+      "url": "https://github.com/CageTV/Effects-11-Nymphs",
+      "snippet": "Stars:0 | Effects 11 Claude - Nymphs Effect 11 preset with a vibrance layer, bloom cap and softer water reflection (Community Shaders preset pack)"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "artmpa3b/living-koi-pond",
+      "url": "https://github.com/artmpa3b/living-koi-pond",
+      "snippet": "Stars:0 | A Claude skill and a WebGPU template: a living koi pond behind your web page. Water with caustics, three koi, water lilies, rings from a click that call the fish over."
+    },
+    {
+      "date": "2026-12-22",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "github",
+      "title": "Swarnim005/esp32-ai-water-quality-analyzer-AQUASENSE-_",
+      "url": "https://github.com/Swarnim005/esp32-ai-water-quality-analyzer-AQUASENSE-_",
+      "snippet": "Stars:0 | Real-time IoT water quality analyzer using ESP32, pH/TDS/turbidity sensors, and Google Gemini AI for instant safety diagnosis and treatment advice."
     }
   ]
 }

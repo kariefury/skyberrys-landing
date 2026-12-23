@@ -12809,6 +12809,36 @@
       "title": "Swarnim005/esp32-ai-water-quality-analyzer-AQUASENSE-_",
       "url": "https://github.com/Swarnim005/esp32-ai-water-quality-analyzer-AQUASENSE-_",
       "snippet": "Stars:0 | Real-time IoT water quality analyzer using ESP32, pH/TDS/turbidity sensors, and Google Gemini AI for instant safety diagnosis and treatment advice."
+    },
+    {
+      "date": "2026-12-23",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Deepika-0711/MarineSense",
+      "url": "https://github.com/Deepika-0711/MarineSense",
+      "snippet": "Stars:0 | Marine Water Quality Analysis System using real-world NOAA NERRS data and machine learning"
+    },
+    {
+      "date": "2026-12-23",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "sukritjb20/ai_by_sukrit024339",
+      "url": "https://github.com/sukritjb20/ai_by_sukrit024339",
+      "snippet": "Stars:0 | AI laboratory notebooks: water jug problem, 8-puzzle BFS, goal test, and vacuum cleaning agent."
+    },
+    {
+      "date": "2026-12-23",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "SomouthBothrasith/angkor-water-festival-theme",
+      "url": "https://github.com/SomouthBothrasith/angkor-water-festival-theme",
+      "snippet": "Stars:0 | Angkor Wat under a full moon: a dark, animated theme for the Claude desktop and mobile apps"
     }
   ]
 }

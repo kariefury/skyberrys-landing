@@ -12839,6 +12839,66 @@
       "title": "SomouthBothrasith/angkor-water-festival-theme",
       "url": "https://github.com/SomouthBothrasith/angkor-water-festival-theme",
       "snippet": "Stars:0 | Angkor Wat under a full moon: a dark, animated theme for the Claude desktop and mobile apps"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "alihyderbaloch/Water_Quality_Prediction",
+      "url": "https://github.com/alihyderbaloch/Water_Quality_Prediction",
+      "snippet": "Stars:0 | Water Potability Prediction using Machine Learning and Research Paper Comparison"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "ondercoskun-34/Water-Quality-Classification",
+      "url": "https://github.com/ondercoskun-34/Water-Quality-Classification",
+      "snippet": "Stars:0 | Machine learning-based water potability classification using Random Forest, with exploratory data analysis, model comparison, and an interactive Streamlit application."
+    },
+    {
+      "date": "2026-12-24",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "igridlab-code/AI-BASED-ZERO-WASTE-AGRICULTURAL-BIOREFINERY",
+      "url": "https://github.com/igridlab-code/AI-BASED-ZERO-WASTE-AGRICULTURAL-BIOREFINERY",
+      "snippet": "Stars:0 | An AI-based zero-waste agricultural biorefinery that converts agricultural waste into clean hydrogen energy through biological fermentation. It further explores biogas production, nutrient recovery, and water reuse from residual waste, promoting sustainable energy, resource conservation, and environmental protection."
+    },
+    {
+      "date": "2026-12-24",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "durvasawant511/AquaGuard-AI",
+      "url": "https://github.com/durvasawant511/AquaGuard-AI",
+      "snippet": "Stars:0 | An AI-powered water quality monitoring and reporting web application developed for UN Sustainable Development Goal 6 (Clean Water and Sanitation). It helps users report water quality concerns, access water safety information, and interact with an AI-based water safety assistant."
+    },
+    {
+      "date": "2026-12-24",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": "claude-generic",
+      "source": "github",
+      "title": "onemiless/water-and-sunlight",
+      "url": "https://github.com/onemiless/water-and-sunlight",
+      "snippet": "Stars:0 | Water and Sunlight — 1:58.5 1080p inverse-caustics optimal-transport short film created from scratch by Claude Opus 5.6 (effort: max)"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "SpongeXT/relay-water-check",
+      "url": "https://github.com/SpongeXT/relay-water-check",
+      "snippet": "Stars:1 | 通用中转站水分检测：提示词缓存寿命（TTL）+ 计费水分/等效倍率审计；支持 DSH、DSH Go、Codex、Antigravity、Claude Code 与独立 CLI，克隆即可安装。"
     }
   ]
 }

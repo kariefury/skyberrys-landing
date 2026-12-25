@@ -12899,6 +12899,46 @@
       "title": "SpongeXT/relay-water-check",
       "url": "https://github.com/SpongeXT/relay-water-check",
       "snippet": "Stars:1 | 通用中转站水分检测：提示词缓存寿命（TTL）+ 计费水分/等效倍率审计；支持 DSH、DSH Go、Codex、Antigravity、Claude Code 与独立 CLI，克隆即可安装。"
+    },
+    {
+      "date": "2026-12-25",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "aravinddobbala0109-gif/smart_water_quality_analyzer",
+      "url": "https://github.com/aravinddobbala0109-gif/smart_water_quality_analyzer",
+      "snippet": "Stars:0 | A machine learning-based project that analyzes water quality parameters and classifies water into three categories: Good, Moderate, and Poor. It involves data preprocessing, exploratory data analysis, model training, hyperparameter tuning, evaluation, and model interpretability to identify the best-performing classification model."
+    },
+    {
+      "date": "2026-12-25",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Yashashwi-Mishra-ML/Snake-Water-Gun",
+      "url": "https://github.com/Yashashwi-Mishra-ML/Snake-Water-Gun",
+      "snippet": "Stars:0 | Test your luck in Snake Water Gun! 🐍💧🔫 Face off against a randomized AI opponent in this fast-paced twist on Rock, Paper, Scissors. Snake drinks water, water douses gun, and gun beats snake. Lightweight, fast, and built with clean, minimal code. Can you beat the machine?"
+    },
+    {
+      "date": "2026-12-25",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "AllanBinder/orchid-water-alert",
+      "url": "https://github.com/AllanBinder/orchid-water-alert",
+      "snippet": "Stars:0 | Solar moisture sensor for an orchid: ESP32-C3, capacitive probe, small web API, checked by Claude twice a day."
+    },
+    {
+      "date": "2026-12-25",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "antoniomiguelareia/carbon-calculator",
+      "url": "https://github.com/antoniomiguelareia/carbon-calculator",
+      "snippet": "Stars:0 | Animated mockup for a carbon and water calculator for Claude users"
     }
   ]
 }

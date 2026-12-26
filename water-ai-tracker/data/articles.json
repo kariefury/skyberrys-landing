@@ -12939,6 +12939,86 @@
       "title": "antoniomiguelareia/carbon-calculator",
       "url": "https://github.com/antoniomiguelareia/carbon-calculator",
       "snippet": "Stars:0 | Animated mockup for a carbon and water calculator for Claude users"
+    },
+    {
+      "date": "2026-12-26",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "sakshambhagat9117-lab/aquacity2.0",
+      "url": "https://github.com/sakshambhagat9117-lab/aquacity2.0",
+      "snippet": "Stars:0 | AquaCity AI 2.0 - 3D Indian Water Supply and Demand Management Platform (Butibori Nagar Parishad PS-1.2)"
+    },
+    {
+      "date": "2026-12-26",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "sakshambhagat9117-lab/Aquacity",
+      "url": "https://github.com/sakshambhagat9117-lab/Aquacity",
+      "snippet": "Stars:0 | AquaCity AI - Intelligent Urban Water Supply and Demand Management System (Butibori Nagar Parishad PS-1.2)"
+    },
+    {
+      "date": "2026-12-26",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "sagork/river-water-quality-prediction",
+      "url": "https://github.com/sagork/river-water-quality-prediction",
+      "snippet": "Stars:0 | Machine learning and deep learning models (XGBoost, LightGBM, MLP, and Stacked Ensemble) for predicting river water quality, complete with EDA and dataset."
+    },
+    {
+      "date": "2026-12-26",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "nailzaman12-source/Project-Horizon-",
+      "url": "https://github.com/nailzaman12-source/Project-Horizon-",
+      "snippet": "Stars:0 | PROJECT HORIZON is an independent global initiative dedicated to serving humanity, protecting Earth, promoting education, advancing scientific research, responsible AI, clean water, sustainable energy, and humanitarian cooperation for a better future."
+    },
+    {
+      "date": "2026-12-26",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "sneha926352-pixel/adobe-dm-hydrasync-926352-final",
+      "url": "https://github.com/sneha926352-pixel/adobe-dm-hydrasync-926352-final",
+      "snippet": "Stars:0 | HydraSync AI — Digital Marketing Campaign DevelopmentConcept: Multi-platform campaign for a UV-C self-cleaning smart water bottle with hydration tracking and AI wellness reminders.Objectives: 500k+ reach, 25k+ landing page visits, 4,000+ waitlist sign-ups, and 800+ pre-orders in 90 days.Target Audience: Tech-savvy professionals"
+    },
+    {
+      "date": "2026-12-26",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": "claude-generic",
+      "source": "github",
+      "title": "palych65/hyper-realistic-3d-game-engine",
+      "url": "https://github.com/palych65/hyper-realistic-3d-game-engine",
+      "snippet": "Stars:0 | Hyper-realistic 3D game engine that works in the browser, written by Claude Opus 5.6 in Claude Code. Photorealistic PBR materials, water, sky, reflections and light in real time with WebGPU, WGSL and TypeScript. With a starter game as a template for your own 3D builds. Built on RallyBench."
+    },
+    {
+      "date": "2026-12-26",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "gabrielric3d/tibia-mapping",
+      "url": "https://github.com/gabrielric3d/tibia-mapping",
+      "snippet": "Stars:0 | Mapping rules for Tibia maps in RME: borders, sprite patterns, floors, walls, detail, mountains and water. Works as a Claude skill."
+    },
+    {
+      "date": "2026-12-26",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Pyroccc/Slack-Water",
+      "url": "https://github.com/Pyroccc/Slack-Water",
+      "snippet": "Stars:0 | Slack water Claude code"
     }
   ]
 }

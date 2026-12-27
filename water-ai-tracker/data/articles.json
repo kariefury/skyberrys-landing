@@ -13019,6 +13019,56 @@
       "title": "Pyroccc/Slack-Water",
       "url": "https://github.com/Pyroccc/Slack-Water",
       "snippet": "Stars:0 | Slack water Claude code"
+    },
+    {
+      "date": "2026-12-27",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "workforakng/WaterQualityPrediction",
+      "url": "https://github.com/workforakng/WaterQualityPrediction",
+      "snippet": "Stars:3 | This AI-powered project predicts six major water pollutants using historical station-based monitoring data and the year. The goal is to support environmental analysis and forecasting using machine learning techniques."
+    },
+    {
+      "date": "2026-12-27",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": null,
+      "source": "github",
+      "title": "MahsaNR/AIHABs-Water-Quality-Project-GFZ",
+      "url": "https://github.com/MahsaNR/AIHABs-Water-Quality-Project-GFZ",
+      "snippet": "Stars:0 | Python workflow for predicting water quality related to the algal blooms in inland waters in Spain, using Sentinel-2 and Landsat time series, Google Earth Engine and machine learning. My contribution at GFZ Potsdam to the European AIHABs project on harmful algal blooms."
+    },
+    {
+      "date": "2026-12-27",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "ShrishtikaRai/JalRakshak",
+      "url": "https://github.com/ShrishtikaRai/JalRakshak",
+      "snippet": "Stars:1 | Smart Water Quality Monitoring and Prediction System using Machine Learning and Streamlit. Predicts whether water is safe to drink based on pH, hardness, solids and other parameters."
+    },
+    {
+      "date": "2026-12-27",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Ahmet-Talha-Kavakli/everbrew",
+      "url": "https://github.com/Ahmet-Talha-Kavakli/everbrew",
+      "snippet": "Stars:0 | A small alchemy game: combine water, fire, wind and earth into 288 elements. Plays in the browser, no dependencies."
+    },
+    {
+      "date": "2026-12-27",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "ecoreal/ctxwall",
+      "url": "https://github.com/ecoreal/ctxwall",
+      "snippet": "Stars:0 | Live dashboard for every AI coding session on your machine — Claude Code, Codex, ZCode, CodeBuddy, pi: liveness, tokens, context-window water level. Read-only, localhost-only, zero dependencies."
     }
   ]
 }

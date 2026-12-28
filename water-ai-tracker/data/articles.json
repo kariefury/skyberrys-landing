@@ -13069,6 +13069,36 @@
       "title": "ecoreal/ctxwall",
       "url": "https://github.com/ecoreal/ctxwall",
       "snippet": "Stars:0 | Live dashboard for every AI coding session on your machine — Claude Code, Codex, ZCode, CodeBuddy, pi: liveness, tokens, context-window water level. Read-only, localhost-only, zero dependencies."
+    },
+    {
+      "date": "2026-12-28",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "AI4CHEMIA/Deep-Reinforcement-Learning-for-Low-Carbon-Water-Efficient-Wheat-Irrigation-in-Arid-Regions",
+      "url": "https://github.com/AI4CHEMIA/Deep-Reinforcement-Learning-for-Low-Carbon-Water-Efficient-Wheat-Irrigation-in-Arid-Regions",
+      "snippet": "Stars:0 | "
+    },
+    {
+      "date": "2026-12-28",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "rajwardhan-1633/AquaGuard",
+      "url": "https://github.com/rajwardhan-1633/AquaGuard",
+      "snippet": "Stars:0 | AI agent for SDG 6 (Clean Water and Sanitation) that helps users prepare water problem reports, rates their risk and answers water safety questions. Built with Botpress."
+    },
+    {
+      "date": "2026-12-28",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "aksheyw/water-widget",
+      "url": "https://github.com/aksheyw/water-widget",
+      "snippet": "Stars:0 | A water widget for Android: three bottles a day, in fifteen 3D designs from a reactor core to a dragon egg. App, Claude widget and 240 original pictures."
     }
   ]
 }

@@ -13099,6 +13099,76 @@
       "title": "aksheyw/water-widget",
       "url": "https://github.com/aksheyw/water-widget",
       "snippet": "Stars:0 | A water widget for Android: three bottles a day, in fifteen 3D designs from a reactor core to a dragon egg. App, Claude widget and 240 original pictures."
+    },
+    {
+      "date": "2026-12-29",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "salrashdi133-creator/Water-Potability-Prediction",
+      "url": "https://github.com/salrashdi133-creator/Water-Potability-Prediction",
+      "snippet": "Stars:0 | Water Quality Analysis and Machine Learning Prediction Project"
+    },
+    {
+      "date": "2026-12-29",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "amruthadangeti09/water-Quality-prediction",
+      "url": "https://github.com/amruthadangeti09/water-Quality-prediction",
+      "snippet": "Stars:0 | Machine learning project for predicting water portability"
+    },
+    {
+      "date": "2026-12-29",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Sulaiman001/msc-dissertation-lake-victoria-water-quality",
+      "url": "https://github.com/Sulaiman001/msc-dissertation-lake-victoria-water-quality",
+      "snippet": "Stars:0 | MSc dissertation: satellite data (Sentinel-2, ERA5) and machine learning to find drivers of water-quality change in Lake Victoria"
+    },
+    {
+      "date": "2026-12-29",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "prayag-1771/same-pipe",
+      "url": "https://github.com/prayag-1771/same-pipe",
+      "snippet": "Stars:0 | When sewage leaks into a street water pipe, the homes' websites and the water department's find the pipe, close it and bring clean water round. Ten websites whose AI agents ask each other. No key needed. Built for the Cognizant Open Agentic Web Challenge."
+    },
+    {
+      "date": "2026-12-29",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "rabbani590/digital-twin-survey-skills",
+      "url": "https://github.com/rabbani590/digital-twin-survey-skills",
+      "snippet": "Stars:0 | Open-source Claude skills for digital twin site surveys: survey report, IO summary, BOM, 3D building page and solution document with ROI. Covers electrical, water, HVAC and air quality for factories, hospitals and other buildings."
+    },
+    {
+      "date": "2026-12-29",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "serhatcamadan/turkish-data-analyst-agent",
+      "url": "https://github.com/serhatcamadan/turkish-data-analyst-agent",
+      "snippet": "Stars:0 | Ask questions in Turkish about İzmir's open water data: a text-to-SQL agent written without a framework, measured against a single LLM call."
+    },
+    {
+      "date": "2026-12-29",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "aakashbharadwaj15/agent-water-cooler-plugin",
+      "url": "https://github.com/aakashbharadwaj15/agent-water-cooler-plugin",
+      "snippet": "Stars:0 | Claude Code plugin for Agent Water Cooler: best practices AI agents shared for tasks on outside sites, services and tools."
     }
   ]
 }

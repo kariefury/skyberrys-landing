@@ -13169,6 +13169,96 @@
       "title": "aakashbharadwaj15/agent-water-cooler-plugin",
       "url": "https://github.com/aakashbharadwaj15/agent-water-cooler-plugin",
       "snippet": "Stars:0 | Claude Code plugin for Agent Water Cooler: best practices AI agents shared for tasks on outside sites, services and tools."
+    },
+    {
+      "date": "2026-12-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "agentpopulation/79000-water-supply-apis-for-agents-by-agentpopulation",
+      "url": "https://github.com/agentpopulation/79000-water-supply-apis-for-agents-by-agentpopulation",
+      "snippet": "Stars:0 | Water supply: 79,242 public API endpoints for AI agents, no key needed. Each passed a data call in December 2026. CSV, CC BY 4.0. By agentpopulation.com"
+    },
+    {
+      "date": "2026-12-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "udiiithh/water-quality-analysis",
+      "url": "https://github.com/udiiithh/water-quality-analysis",
+      "snippet": "Stars:0 | Water quality analysis: EDA, SQL, machine learning and Power BI dashboard"
+    },
+    {
+      "date": "2026-12-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "husseinqudeeroh-web/aquaculture-water-quality-analysis",
+      "url": "https://github.com/husseinqudeeroh-web/aquaculture-water-quality-analysis",
+      "snippet": "Stars:0 | Exploratory data analysis and machine learning classification of fish farm water-quality records."
+    },
+    {
+      "date": "2026-12-30",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "iamtalker/valley-water-chlorine",
+      "url": "https://github.com/iamtalker/valley-water-chlorine",
+      "snippet": "Stars:0 | 계곡물을 쓰는 마을 수도의 11년 치 수질검사로 본 소독 염소와 균 (Claude 제작)"
+    },
+    {
+      "date": "2026-12-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "neconeco0306/three-minute-noodles",
+      "url": "https://github.com/neconeco0306/three-minute-noodles",
+      "snippet": "Stars:0 | Can your AI wait three minutes? Give it instant noodles, hot water and no clock, and see when it eats."
+    },
+    {
+      "date": "2026-12-30",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "mooniemoon-lab/monet-pond",
+      "url": "https://github.com/mooniemoon-lab/monet-pond",
+      "snippet": "Stars:0 | Photorealistic procedural 3D recreation of Claude Monet's Water Lily Pond (Giverny) in Three.js, TypeScript, GLSL, and Web Audio."
+    },
+    {
+      "date": "2026-12-30",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "jackspiluttini/film-river",
+      "url": "https://github.com/jackspiluttini/film-river",
+      "snippet": "Stars:10 | Claude skill and scripts for realistic river water on one graphics card: NVIDIA Warp simulation, foam, and a Blender render."
+    },
+    {
+      "date": "2026-12-30",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "AntonioCMP/watermelon",
+      "url": "https://github.com/AntonioCMP/watermelon",
+      "snippet": "Stars:1 | Hace que Claude Code sea más fácil de leer en la terminal: temas separados, decisiones resaltadas, subagentes en vivo, uso y gasto."
+    },
+    {
+      "date": "2026-12-30",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Vkeertanb15/Terrabyte-settlement-solutions",
+      "url": "https://github.com/Vkeertanb15/Terrabyte-settlement-solutions",
+      "snippet": "Stars:1 | Property search that shows home buyers flood, air quality, safety and water risks before they pay. 1st Runner-Up, NASA Space Apps Challenge 2025, Bengaluru."
     }
   ]
 }

@@ -13259,6 +13259,76 @@
       "title": "Vkeertanb15/Terrabyte-settlement-solutions",
       "url": "https://github.com/Vkeertanb15/Terrabyte-settlement-solutions",
       "snippet": "Stars:1 | Property search that shows home buyers flood, air quality, safety and water risks before they pay. 1st Runner-Up, NASA Space Apps Challenge 2025, Bengaluru."
+    },
+    {
+      "date": "2026-12-31",
+      "company": "openai",
+      "model_family": "gpt",
+      "model_variant": null,
+      "source": "semantic_scholar",
+      "title": "Development of an IoT and AI-Integrated Web Platform for Real-Time River Water Quality Monitoring in Pahang River",
+      "url": "https://www.semanticscholar.org/paper/6f6b2ffae820596fab3c2092660b184e7d096335",
+      "snippet": "River water quality monitoring is essential for supporting environmental protection and early decision-making. However, IoT-based monitoring systems often generate large volumes of sensor data that are stored but not fully transformed into actionable information. This study presents the design and implementation of iSENS-Air, an AI-driven web-based decision support system for real-time river water"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "marimuthusubbu1-commits/AI-Air-and-water-quality-prediction-system",
+      "url": "https://github.com/marimuthusubbu1-commits/AI-Air-and-water-quality-prediction-system",
+      "snippet": "Stars:0 | AI-driven air and water quality prediction using Machine Learning and location-based environmental analysis"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "itzznandini-2515/AquaSense",
+      "url": "https://github.com/itzznandini-2515/AquaSense",
+      "snippet": "Stars:0 | An intelligent water quality monitoring and analysis platform using data science and machine learning to identify anomalies and predict potential water quality deterioration."
+    },
+    {
+      "date": "2026-12-31",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "shashanksambu/bubble-ai",
+      "url": "https://github.com/shashanksambu/bubble-ai",
+      "snippet": "Stars:0 | Responsive AI chatbot built for desktop and mobile with a clean white UI, transparent water-bubble logo and loading animations, Groq chat with live web search, free image generation, and user accounts — deployed on Netlify with hidden serverless API keys."
+    },
+    {
+      "date": "2026-12-31",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "iamtalker/weir-water-compare",
+      "url": "https://github.com/iamtalker/weir-water-compare",
+      "snippet": "Stars:0 | 보가 들어선 강은 다른 강보다 맑아졌나. 4대강 보 16곳 구간의 앞뒤 수질을 비슷한 하천과 견줌 (Claude 제작)"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "iamtalker/spring-water-record",
+      "url": "https://github.com/iamtalker/spring-water-record",
+      "snippet": "Stars:0 | 지난여름에 부적합이던 약수터는 이번 여름에 얼마나 다시 걸리나. 부산과 인천의 검사를 이은 자료 (Claude 제작)"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Estimaj/claude-mods",
+      "url": "https://github.com/Estimaj/claude-mods",
+      "snippet": "Stars:0 | Personal Claude Code mods: cache-guard, usage-widget, drink-water"
     }
   ]
 }

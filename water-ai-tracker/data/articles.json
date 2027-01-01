@@ -13329,6 +13329,26 @@
       "title": "Estimaj/claude-mods",
       "url": "https://github.com/Estimaj/claude-mods",
       "snippet": "Stars:0 | Personal Claude Code mods: cache-guard, usage-widget, drink-water"
+    },
+    {
+      "date": "2027-01-01",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Navakanth06/Water-Quality-Prediction",
+      "url": "https://github.com/Navakanth06/Water-Quality-Prediction",
+      "snippet": "Stars:0 | A Machine Learning-based Water Quality Prediction System that estimates six water pollutants (O2, NO3, NO2, SO4, PO4, CL) using historical monitoring data, station ID, year, and month. Built with Python, Scikit-learn, and Streamlit."
+    },
+    {
+      "date": "2027-01-01",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "pingleomkar09-hub/AI-Water-Crisis-Detection",
+      "url": "https://github.com/pingleomkar09-hub/AI-Water-Crisis-Detection",
+      "snippet": "Stars:0 | AI-based water quality monitoring and water shortage risk detection system using Python and Machine Learning."
     }
   ]
 }

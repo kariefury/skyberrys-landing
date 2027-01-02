@@ -13349,6 +13349,96 @@
       "title": "pingleomkar09-hub/AI-Water-Crisis-Detection",
       "url": "https://github.com/pingleomkar09-hub/AI-Water-Crisis-Detection",
       "snippet": "Stars:0 | AI-based water quality monitoring and water shortage risk detection system using Python and Machine Learning."
+    },
+    {
+      "date": "2027-01-02",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "semantic_scholar",
+      "title": "AquaTrack: An Intelligent Water Quality Monitoring and Incident Reporting Platform for Sustainable Water Management",
+      "url": "https://www.semanticscholar.org/paper/fb381309ab0719266b949eed4a4d401889929870",
+      "snippet": "The water service provider in the City of San Fernando, Pampanga previously handled consumer complaints through Facebook and Google Forms, which produced administrative backlogs, delayed or unanswered responses, and a lack of centralized tracking, while real-time monitoring of water conditions was absent. To address these gaps, this study developed and evaluated AquaTrack, a prototype integrated w"
+    },
+    {
+      "date": "2027-01-02",
+      "company": "google",
+      "model_family": "gemini",
+      "model_variant": "gemini-generic",
+      "source": "semantic_scholar",
+      "title": "Automated Leak Detection in Drip Irrigation Systems Using RGB Cameras and Deep-Learning Object Detection with a Synthetic Dataset",
+      "url": "https://www.semanticscholar.org/paper/d226aa17eef1cca85418b8338c94513d1be4af02",
+      "snippet": "Increasing demands for water efficiency in agriculture have led to the widespread adoption of smart irrigation systems. Drip irrigation, although widely adopted for its efficiency, remains susceptible to leaks resulting from wear, animal interference, and varying environmental conditions. Manual detection of such leaks is time-consuming, challenging to scale, and susceptible to human error. These "
+    },
+    {
+      "date": "2027-01-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "mitreshchadhokar9/Aqua-Connect",
+      "url": "https://github.com/mitreshchadhokar9/Aqua-Connect",
+      "snippet": "Stars:0 | AquaConnect is an AI-powered Smart Water Management Platform designed to monitor water supply, predict water shortages, manage water resources, and connect citizens with municipal water services through intelligent automation and multilingual AI assistance."
+    },
+    {
+      "date": "2027-01-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "gulfsha910-pixel/Indian-River-Water-Quality-Analysis",
+      "url": "https://github.com/gulfsha910-pixel/Indian-River-Water-Quality-Analysis",
+      "snippet": "Stars:0 | Analysis and Machine Learning-based classification of Indian river water quality using Python, Pandas, NumPy, and Scikit-learn."
+    },
+    {
+      "date": "2027-01-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "Tanish-1106/aqua-titans",
+      "url": "https://github.com/Tanish-1106/aqua-titans",
+      "snippet": "Stars:0 | AI-validated autonomous zero-drain household water tank cleaning robot (DIPEX-2027)."
+    },
+    {
+      "date": "2027-01-02",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "fynnfluegge/monet.nvim",
+      "url": "https://github.com/fynnfluegge/monet.nvim",
+      "snippet": "Stars:156 | Neovim theme inspired by Claude Monet's iconic water lilies"
+    },
+    {
+      "date": "2027-01-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "SaifulShaik/almanac-water",
+      "url": "https://github.com/SaifulShaik/almanac-water",
+      "snippet": "Stars:0 | Log a drink in one second and watch the glass fill. A small Mac app."
+    },
+    {
+      "date": "2027-01-02",
+      "company": "anthropic",
+      "model_family": "claude",
+      "model_variant": null,
+      "source": "github",
+      "title": "Faizan278/paani_water",
+      "url": "https://github.com/Faizan278/paani_water",
+      "snippet": "Stars:0 | Water tracker with an animated wave and weekly chart. Built with Flutter. Made with assistance from Claude AI."
+    },
+    {
+      "date": "2027-01-02",
+      "company": "general",
+      "model_family": null,
+      "model_variant": null,
+      "source": "github",
+      "title": "StarKnightt/water-slide",
+      "url": "https://github.com/StarKnightt/water-slide",
+      "snippet": "Stars:5 | Ride a water slide high above a jungle, down into the sea. In your browser. Raw WebGPU, everything made in code."
     }
   ]
 }
